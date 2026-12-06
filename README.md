@@ -6,7 +6,7 @@
 
 Cloudflare Turnstile for Elementor Pro forms: automatic on v4 atomic forms and a Turnstile field for the classic form widget, verified on the server.
 
-**[Install from wordpress.org](https://wordpress.org/plugins/openvault-human-check-for-elementor-forms/)** · [Plugin page and docs](https://openvault.pro/plugins/openvault-human-check-for-elementor-forms?utm_source=github&utm_medium=readme&utm_campaign=openvault-human-check-for-elementor-forms) · [All OpenVault plugins](https://openvault.pro/plugins?utm_source=github&utm_medium=readme&utm_campaign=openvault-human-check-for-elementor-forms)
+**[Install from wordpress.org](https://wordpress.org/plugins/openvault-human-check-for-elementor-forms/)** · [Plugin page and docs](https://openvault.pro/plugins/openvault-human-check-for-elementor-forms?utm_source=github&utm_medium=readme&utm_campaign=openvault-human-check-for-elementor-forms) · [All OpenVault plugins](https://openvault.pro/plugins?utm_source=github&utm_medium=readme&utm_campaign=openvault-human-check-for-elementor-forms) · [Reviews](https://wordpress.org/support/plugin/openvault-human-check-for-elementor-forms/reviews/) · [Support forum](https://wordpress.org/support/plugin/openvault-human-check-for-elementor-forms/)
 
 ## Description
 
@@ -53,6 +53,8 @@ Nothing is blocked: forms keep working without protection until you add the keys
 - **[OpenVault Pro](https://openvault.pro/pricing?utm_source=github&utm_medium=readme&utm_campaign=openvault-human-check-for-elementor-forms)**: every plugin in the catalogue, updated from your WordPress dashboard.
 - **[AI Alt Text & Image Renamer](https://openvault.pro/plugins/openvault-ai-image-renamer?utm_source=github&utm_medium=readme&utm_campaign=openvault-human-check-for-elementor-forms)**: alt text and SEO filenames for your media library, written by a vision model (OpenAI, Anthropic or Gemini). Free + Pro.
 - **[AI Translator for WPML](https://openvault.pro/plugins/openvault-ai-translator-for-wpml?utm_source=github&utm_medium=readme&utm_campaign=openvault-human-check-for-elementor-forms)**: translate your WordPress site with AI through WPML, with translation memory and cost per language.
+
+Also on wordpress.org: [reCAPTCHA for Elementor Forms](https://wordpress.org/plugins/openvault-spam-shield-with-recaptcha-for-elementor/), [Mega Menu for Elementor](https://wordpress.org/plugins/openvault-mega-menu-for-elementor/).
 
 The changelog is in [readme.txt](readme.txt). Issues and pull requests are welcome.
 
