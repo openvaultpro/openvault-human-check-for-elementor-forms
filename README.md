@@ -24,11 +24,11 @@ Requires Elementor Pro. Settings live in *Settings > Human Check*.
 
 ## Screenshots
 
-![](.github/assets/screenshot-1.png)
+![An Elementor v4 form protected by Cloudflare Turnstile.](.github/assets/screenshot-1.png)
+*An Elementor v4 form protected by Cloudflare Turnstile.*
 
-
-![](.github/assets/screenshot-2.png)
-
+![Settings screen: keys, widget theme, size, appearance, language and error messages.](.github/assets/screenshot-2.png)
+*Settings screen: keys, widget theme, size, appearance, language and error messages.*
 
 ## Installation
 
